@@ -51,7 +51,8 @@ It is useful to note that when using `load_from_dict()` any parameters not speci
 This will create a directory at `./out/<effect>/` with all of the frames of the particle effect that can be used to compile into a gif or video using something like [`imageio`](https://github.com/imageio/imageio).
 
 ```sh
-pip install pillow
+# butuh Python >= 3.11
+pip install -r requirements.txt
 ```
 
 ```python

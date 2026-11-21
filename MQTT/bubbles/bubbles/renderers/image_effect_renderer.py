@@ -32,7 +32,8 @@ class ImageEffectRenderer(EffectRenderer):
         return texture
 
     def _load_texture(self, filename):
-        return Image.open(filename)
+        with Image.open(filename) as image:
+            return image.copy()
 
     def _get_shape_surface(self, particle):
         size = round(self.base_size * particle.scale)
