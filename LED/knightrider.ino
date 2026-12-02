@@ -16,7 +16,9 @@ Budi Rahardjo (@rahard)
 // pin config for Wemos D1 mini
 // int led[] = {2, 0, 4, 5, 3, 1};
 // pin config for ESP32WROOM
-int led[] = {19, 18, 5, 17, 16, 4};
+// int led[] = {19, 18, 5, 17, 16, 4};
+// pin config for COSMOS.ID
+int led[] = {25, 12, 14, 4, 1, 3};
 int NUMLED = 6; // number of LEDS
 int WAITFOR = 100;
 int i;
