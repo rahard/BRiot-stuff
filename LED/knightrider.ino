@@ -2,7 +2,7 @@
 Knight Rider LED
 
 Public Domain
-September 2016,2017
+September 2016,2017,2026
 Budi Rahardjo (@rahard)
 
 */
@@ -11,10 +11,10 @@ Budi Rahardjo (@rahard)
 // int led[] = {15, 2, 0, 4, 5, 3};
 // pin configuration for Arduino UNU board
 // int led[] = {13, 12, 11, 10, 9, 8};
-// pin config for NodeMCU
-// int led[] = {14, 12, 13, 15, 3, 1};
+// pin config for NodeMCU atau ESP8266
+int led[] = {14, 12, 13, 15, 3, 1};
 // pin config for Wemos D1 mini
-int led[] = {2, 0, 4, 5, 3, 1};
+// int led[] = {2, 0, 4, 5, 3, 1};
 int NUMLED = 6; // number of LEDS
 int WAITFOR = 100;
 int i;
